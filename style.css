@@ -1,0 +1,240 @@
+*{
+    padding: 0;
+    margin: 0;
+    color: white;
+    font-family: sans-serif;
+}
+:root{
+--main-color: #123;
+--background-clip:  rgb(15, 37, 59);
+--prod-color: rgba(0, 126, 252, 0.845);
+--product-color:rgba(0, 128, 255, 0.667);
+
+}
+body:has(#darkModeSwitch:checked) {
+    --main-color: rgb(4, 4, 4);
+    --background-clip: rgb(49, 48, 49);
+    --prod-color: #9d9797ca;
+--product-color:#9d9797a9;
+}
+body{
+    background-color:var(--background-clip);
+    display: flex;
+}
+.menu{
+    background-color: var(--main-color);
+    width: 50px;
+    height: 100vh;
+    padding: 20px;
+    overflow: hidden;
+    transition: .5s;
+}
+.menu:hover{
+    width: 260px;
+}
+ul{
+    list-style: none;
+    position: relative;
+    height: 95%;
+}
+ul li a {
+    display: block;
+    text-decoration: none;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    transition: 0.4s;
+}
+ul li a:hover, .data-info .box:hover , td:hover {
+    background-color: #ffffff55;
+}
+.log-out{
+    position:absolute;
+    bottom: 0;
+    width: 100%;
+}
+.log-out a{
+    background-color: #a00;
+}
+ul li a i {
+    font-size: 30px;
+
+}
+.img-box{
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+   
+}
+.img-box img{
+    width: 100%;
+}
+.profile
+{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.profile h2{
+    font-size: 20px;
+}
+.content
+{
+    width: 100%;
+    margin: 10px;
+    
+}
+
+.search{
+    background-color:var(--main-color);
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-radius: 10px;
+      margin: 10px 0;
+}
+.search-input
+{
+    flex: 1; 
+    padding: 8px 10px;
+    border: none;
+    border-radius: 5px;
+    outline: none; 
+    font-size: 16px;
+    color: #fff; 
+    background-color: transparent;
+}
+.search-input::placeholder {
+    color: #ccc;
+}
+
+.admin{
+      position:fixed;
+    bottom: 0;
+    width: 100%;
+ margin: 10px;
+    display: flex;
+     background-color:var(--main-color);  
+      align-items: center;
+      border-radius: 10px;
+     justify-content: space-between;
+     
+}
+.data-info{
+  
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;  
+      gap: 10px; 
+}
+.data-info .box  
+{
+    background-color: var(--main-color);
+    height: 150px;
+    flex-basis: 150px;
+    flex-grow: 1;
+    border-radius: 8px;
+    display: flex;
+      align-items: center;
+      justify-content: space-around;
+}
+.data-info .box i{
+    font-size:30px;
+}
+.data-info .box .data{
+text-align: center;
+font-size: 20px;
+}
+.data-info .box .data span{
+    font-size:20px;
+}
+.prod{
+    background-color: var(--prod-color);
+    display: flex;
+    align-items:center ;
+    justify-content: space-between;
+    border-radius: 8px;
+    left: auto;
+    margin: 10px;
+    padding: 20px;
+   
+      flex-wrap: wrap;  
+      gap: 10px; 
+}
+table{
+    width: 100%;
+    text-align: center;
+    border-spacing: 8px;
+}
+td , th{
+    background-color:var(--main-color);
+    height: 40px;
+    border-radius: 8px;
+    padding: 10px;
+}
+th{
+    background-color:var(--product-color);
+}
+
+
+/* شكل السويتش */
+.switch {
+  display: flex;
+  align-items: center;
+  gap :30px;
+  font-size: 20px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50px;
+  background-color: #333;
+  color: #fff;
+  position: relative;
+  transition: background-color 0.3s;
+  display: none;
+
+}
+
+.switch .slider {
+    display: inline-block;
+width: 50px;
+  height: 25px;
+  background-color: #bbb;
+  border-radius: 30px; 
+  position: relative;
+  transition: 0.3s;
+  width: 40px;
+ overflow: hidden;
+}
+.switch .slider::before {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: #fff;
+  border-radius: 50%; 
+  transition: 0.3s;
+}
+
+#darkModeSwitch:checked + .switch .slider::before {
+  transform: translateX(25px);
+   border-radius: 50% 50% 50% 0; 
+}
+
+
+.menu:hover .switch i {
+    display: none;
+}
+.menu:hover .switch {
+    display: flex;
+}
+.menu:hover .fa-moon {
+    display: none;
+}
+
+
+
